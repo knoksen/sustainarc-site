@@ -4,8 +4,8 @@
  "seo_title": "New CPR: Climate Data in the CE Marking and Norway",
  "description": "The new EU Construction Products Regulation puts climate data into the declaration of performance. What is adopted, status in Norway, and what to do now.",
  "dek": "Regulation (EU) 2024/3110 has applied in the EU since January 2026. It turns environmental data into part of the CE marking. Norway has not yet adopted it, but projects can prepare their product data now.",
- "date": "2026-12-02",
- "updated": "2026-12-02",
+ "date": "2026-12-05",
+ "updated": "2026-12-05",
  "minutes": 9,
  "tags": [
   "CPR",
