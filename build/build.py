@@ -83,13 +83,19 @@ def header(active):
 </header>'''
 
 
-FOOTER = '''<footer>
+GROUP_LINKS = '''
+      <a href="https://jarlhalla.com/">Jarlhalla Group</a>
+      <a href="https://jarlhalla.com/ecosystem/">Jarlhalla Ecosystem</a>
+      <a href="https://biolab.jarlhalla.com/">SustainArc BioLab</a>
+      <a href="https://mykoknoks.jarlhalla.com/">MykoKnoks</a>
+      <a href="https://research.jarlhalla.com/news/">Jarlhalla Research News</a>'''
+
+FOOTER = f'''<footer>
   <div class="wrap">
     <div><div class="fb">SUSTAINARC</div><span data-i18n="f_tag">Sustainable architecture and circular construction. Part of the Jarlhalla ecosystem.</span></div>
     <nav aria-label="Footer">
       <a href="/articles/" data-i18n="arts">Articles</a>
-      <a href="https://jarlhalla.com">jarlhalla.com</a>
-      <a href="https://mykoknoks.jarlhalla.com">MykoKnoks</a>
+      {GROUP_LINKS.strip()}
       <span>© 2026 Jarlhalla</span>
     </nav>
   </div>
@@ -327,8 +333,10 @@ def landing(metas):
   <!-- /SA:ARTICLES -->
   <section id="contact">'''
     s = s.replace('<section id="contact">', section, 1)
-    s = s.replace('<a href="https://jarlhalla.com">jarlhalla.com</a>',
-                  '<!-- SA:FOOT --><a href="/articles/" data-no="Artikler">Articles</a>\n      <!-- /SA:FOOT --><a href="https://jarlhalla.com">jarlhalla.com</a>', 1)
+    footer_marker = "<!-- GROUP_LINKS -->"
+    assert s.count(footer_marker) == 1
+    s = s.replace(footer_marker, f'''<!-- SA:FOOT --><a href="/articles/" data-no="Artikler">Articles</a>{GROUP_LINKS}
+      <!-- /SA:FOOT -->''', 1)
     for m in MARKS:
         assert s.count(f"<!-- {m} -->") == 1, m
     return s

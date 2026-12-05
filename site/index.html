@@ -86,7 +86,9 @@ section{padding-block:clamp(36px,5vw,56px)}
 footer{border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
 footer .wrap{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;padding-block:28px}
 footer .fb{font-family:var(--display);font-size:1.3rem;color:var(--ink);letter-spacing:.02em}
-footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
+footer nav{display:flex;flex-wrap:wrap;align-items:center;gap:4px 20px}
+footer nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:underline;text-underline-offset:.18em}
+footer nav a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media (max-width:960px){ .grid4{grid-template-columns:repeat(2,minmax(0,1fr))} }
 @media (max-width:860px){ .hero{grid-template-columns:minmax(0,1fr)} .offers{grid-template-columns:minmax(0,1fr)} }
 @media (max-width:520px){ .grid4{grid-template-columns:minmax(0,1fr)} body{font-size:16px} }
@@ -114,7 +116,7 @@ footer nav{display:flex;flex-wrap:wrap;gap:8px 24px}
 <body>
 <header class="bar">
   <div class="wrap">
-    <a class="brand" href="#top">SUSTAINARC <small data-i18n="by">a Jarlhalla initiative</small></a>
+    <a class="brand" href="/">SUSTAINARC <small data-i18n="by">a Jarlhalla initiative</small></a>
     <nav class="nav" aria-label="Sections">
       <a href="#focus" data-i18n="n1">Focus</a>
       <a href="#practice" data-i18n="n2">In practice</a>
@@ -230,8 +232,12 @@ document.addEventListener("DOMContentLoaded", function(){
     <div><div class="fb">SUSTAINARC</div><span data-i18n="f_tag">Sustainable architecture and circular construction. Part of the Jarlhalla ecosystem.</span></div>
     <nav aria-label="Footer">
       <!-- SA:FOOT --><a href="/articles/" data-no="Artikler">Articles</a>
-      <!-- /SA:FOOT --><a href="https://jarlhalla.com">jarlhalla.com</a>
-      <a href="https://mykoknoks.jarlhalla.com">MykoKnoks</a>
+      <a href="https://jarlhalla.com/">Jarlhalla Group</a>
+      <a href="https://jarlhalla.com/ecosystem/">Jarlhalla Ecosystem</a>
+      <a href="https://biolab.jarlhalla.com/">SustainArc BioLab</a>
+      <a href="https://mykoknoks.jarlhalla.com/">MykoKnoks</a>
+      <a href="https://research.jarlhalla.com/news/">Jarlhalla Research News</a>
+      <!-- /SA:FOOT -->
       <span>© 2026 Jarlhalla</span>
     </nav>
   </div>
