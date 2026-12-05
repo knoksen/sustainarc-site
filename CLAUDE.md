@@ -4,7 +4,8 @@ This repo publishes https://sustainarc.jarlhalla.com. Anything merged to `main` 
 
 ## Hard rules
 
-1. **Never push to `main` without an approval recorded in Notion**: a page in the Jarlhalla Editorial Calendar whose title starts with `APPROVED — SustainArc:` and names the article. Drafts go to a branch `draft/<slug>`.
+1. **Never push to `main` without an approval recorded in Notion**: either (a) a page in the Jarlhalla Editorial Calendar whose title starts with `APPROVED — SustainArc:` and names the article, or (b) the 3-day objection period below has passed for a `DRAFT — SustainArc:` page. Drafts go to a branch `draft/<slug>`.
+   - **3-day objection period (Jarle's decision, 5 December 2026):** a draft counts as approved when at least 3 full days have passed since the last commit on its draft branch, and neither the page body nor its comments contain `STOPP` (any case) or corrections not yet worked in. If Jarle has written corrections, apply them to the draft branch, write `Rettelser innarbeidet <YYYY-MM-DD>` at the top of the page, and wait 3 new days from that commit. When publishing under (b), first rename the page `APPROVED — SustainArc: <title>` and add the line `Auto-godkjent <YYYY-MM-DD> etter 3 dager uten innsigelse` at the top. Every new draft page gets the line `Publiseres automatisk tidligst <date> hvis du ikke skriver STOPP her.`
 2. Never put secrets, tokens, personal data or private addresses in this repo. It is public.
 3. Do not change `src/index.html` content, contact details or services unless Jarle asked for it in the conversation or in the Notion page.
 4. Do not delete or rewrite published articles. Corrections are allowed when the Notion page or Jarle asks for them; add the date to `"updated"` in the front matter.
