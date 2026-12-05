@@ -286,7 +286,8 @@ def strip_marks(s):
 
 
 LANDING_JS = """<script>
-(function(){
+// Runs after the whole page is parsed, so the footer link (below this script) is included.
+document.addEventListener("DOMContentLoaded", function(){
   var els = document.querySelectorAll("[data-no]"), en = [];
   els.forEach(function(el, i){ en[i] = el.textContent; });
   function apply(lang){ els.forEach(function(el, i){ el.textContent = lang === "no" ? el.getAttribute("data-no") : en[i]; }); }
@@ -294,7 +295,7 @@ LANDING_JS = """<script>
   document.getElementById("lang-no").addEventListener("click", function(){ apply("no"); });
   var saved = null; try { saved = localStorage.getItem("sa-lang"); } catch(e){}
   if (saved === "no") apply("no");
-})();
+});
 </script>"""
 
 
