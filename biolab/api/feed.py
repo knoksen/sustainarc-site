@@ -12,8 +12,6 @@ from http.server import BaseHTTPRequestHandler
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 import update_feed  # noqa: E402
 
-ALLOWED = {"https://biolab.jarlhalla.com", "https://sustainarc-biolab.vercel.app"}
-
 
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
@@ -31,8 +29,7 @@ class handler(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Cache-Control", cache)
-        origin = self.headers.get("Origin")
-        self.send_header("Access-Control-Allow-Origin", origin if origin in ALLOWED else "https://biolab.jarlhalla.com")
-        self.send_header("Vary", "Origin")
+        # public, read-only data: one cache entry for every visitor
+        self.send_header("Access-Control-Allow-Origin", "*")
         self.end_headers()
         self.wfile.write(body)
