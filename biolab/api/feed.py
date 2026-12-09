@@ -18,9 +18,12 @@ ALLOWED = {"https://biolab.jarlhalla.com", "https://sustainarc-biolab.vercel.app
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
         try:
-            body = json.dumps(update_feed.build(), ensure_ascii=False).encode("utf-8")
+            feed = update_feed.build()
+            body = json.dumps(feed, ensure_ascii=False).encode("utf-8")
             status = 200
-            cache = "public, max-age=600, s-maxage=43200, stale-while-revalidate=604800"
+            # a partial feed (a source failed) is cached for 30 minutes only
+            cache = ("public, max-age=600, s-maxage=1800, stale-while-revalidate=86400" if feed.get("errors")
+                     else "public, max-age=600, s-maxage=43200, stale-while-revalidate=604800")
         except Exception as e:  # never cache a failure for long
             body = json.dumps({"error": "feed_failed", "detail": str(e)[:200]}).encode("utf-8")
             status = 502

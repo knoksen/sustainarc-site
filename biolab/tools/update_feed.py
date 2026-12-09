@@ -20,6 +20,7 @@ import os
 import re
 import sys
 import time
+import urllib.error
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -76,10 +77,16 @@ NEWS_FEEDS = [
 ]
 
 
-def get(url, timeout=25):
+def get(url, timeout=25, tries=3):
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json, application/xml, text/xml;q=0.9, */*;q=0.5"})
-    with urllib.request.urlopen(req, timeout=timeout) as r:
-        return r.read()
+    for n in range(tries):
+        try:
+            with urllib.request.urlopen(req, timeout=timeout) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or n == tries - 1:
+                raise
+            time.sleep(2 * (n + 1))
 
 
 def clean(text, limit=300):
