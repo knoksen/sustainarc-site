@@ -14,7 +14,7 @@ async function getJSON(url,ms=15000){const c=new AbortController(),t=setTimeout(
 /* ---------- Verified examples (checked against UniProt 2026-12-09) ---------- */
 const EXAMPLES=[
  {id:'Q12718',label:'Lakkase-2',org:'Trametes versicolor',track:'Biomasse',why:'Oksiderer lignin. Studeres for biobaserte lim og fiberplater.',search:'laccase Trametes'},
- {id:'A0A0K8P6T7',label:'PETase',org:'Ideonella sakaiensis',track:'Sirkularitet',why:'Bryter ned PET-plast. Kjent eksempel på enzymatisk resirkulering.',search:'PET hydrolase Ideonella'},
+ {id:'A0A0K8P6T7',label:'PETase',org:'Piscinibacter (Ideonella) sakaiensis',track:'Sirkularitet',why:'Bryter ned PET-plast. Kjent eksempel på enzymatisk resirkulering.',search:'PET hydrolase Ideonella'},
  {id:'P41020',label:'Urease α',org:'Sporosarcina pasteurii',track:'Mineralisering',why:'Driver mikrobiell kalkutfelling (MICP), grunnlaget for biosement.',search:'urease Sporosarcina pasteurii'}];
 function exampleButton(e,small){const b=node('button',undefined,small?'chip':'example');b.type='button';b.append(node('strong',e.label),node('span',small?e.id:e.org+' · '+e.track));b.title=e.why;b.addEventListener('click',()=>loadProtein(e.id,true));return b}
 EXAMPLES.forEach(e=>{$('hero-examples').append(exampleButton(e));$('explore-examples').append(exampleButton(e,true))});
