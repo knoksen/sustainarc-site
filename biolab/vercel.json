@@ -1,12 +1,32 @@
 {
   "functions": {
-    "api/feed.py": { "maxDuration": 120, "includeFiles": "tools/**" }
+    "api/feed.py": {
+      "maxDuration": 150,
+      "includeFiles": "tools/**"
+    },
+    "api/rss.py": {
+      "maxDuration": 120
+    }
   },
-  "crons": [{ "path": "/api/feed", "schedule": "15 2 * * *" }],
+  "crons": [
+    {
+      "path": "/api/feed",
+      "schedule": "15 2 * * *"
+    }
+  ],
   "headers": [
-    { "source": "/(.*)", "headers": [
-      { "key": "X-Content-Type-Options", "value": "nosniff" },
-      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
-    ] }
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
   ]
 }

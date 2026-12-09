@@ -2,7 +2,8 @@
 
 The CDN caches the response (s-maxage 12 h, stale-while-revalidate 7 days),
 so the sources are queried at most a few times a day. A daily Vercel cron
-request keeps the cache warm. No keys or secrets are needed.
+request keeps the cache warm. Items are scored by AI Gateway (ai_review.py)
+with the project's OIDC token; no keys are stored.
 """
 import json
 import os
@@ -11,12 +12,13 @@ from http.server import BaseHTTPRequestHandler
 
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "tools"))
 import update_feed  # noqa: E402
+import ai_review  # noqa: E402
 
 
 class handler(BaseHTTPRequestHandler):
     def do_GET(self):
         try:
-            feed = update_feed.build()
+            feed = ai_review.review(update_feed.build(), self.headers)
             body = json.dumps(feed, ensure_ascii=False).encode("utf-8")
             status = 200
             # a partial feed (a source failed) is cached for 30 minutes only
