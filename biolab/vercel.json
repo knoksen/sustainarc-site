@@ -1,0 +1,12 @@
+{
+  "functions": {
+    "api/feed.py": { "maxDuration": 120, "includeFiles": "tools/**" }
+  },
+  "crons": [{ "path": "/api/feed", "schedule": "15 2 * * *" }],
+  "headers": [
+    { "source": "/(.*)", "headers": [
+      { "key": "X-Content-Type-Options", "value": "nosniff" },
+      { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+    ] }
+  ]
+}

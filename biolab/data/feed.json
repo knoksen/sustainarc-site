@@ -1,0 +1,927 @@
+{
+ "generated": "2026-12-09T19:51:38+00:00",
+ "approval": "Automatisk godkjent ved relevanspoeng >= 3 og sterkt spor-ord (beslutning 2026-12-09). Ikke faglig vurdert.",
+ "tracks": {
+  "biomasse": "Biomasse",
+  "sirkularitet": "Sirkularitet",
+  "mineralisering": "Mineralisering"
+ },
+ "sources": [
+  "forskning.no (RSS)",
+  "TU emne SINTEF (RSS)",
+  "sciencenorway.no partner (RSS)",
+  "Nasjonalt vitenarkiv NVA (API)",
+  "Europe PMC (API)",
+  "OpenAlex (API)"
+ ],
+ "errors": [],
+ "items": [
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Lignin extraction from lignocellulosic biomass using green solvents",
+   "url": "https://nva.sikt.no/registration/01991975300b-4b2b24f0-f8bf-4a52-a956-25b47b173586",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeMaster",
+   "people": [
+    "Zahra Dehghanmanshadi"
+   ],
+   "date": "2025",
+   "score": 9,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Sustainable Chemical Method of Depolymerizing Lignin into Fine Chemicals",
+   "url": "https://nva.sikt.no/registration/0198ea2811e7-c59ddc7a-2882-4fac-8763-1446f06ff652",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeBachelor",
+   "people": [
+    "Odd Reidar Gautun",
+    "Martin Eeg Bager"
+   ],
+   "date": "2024",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Polymer properties of softwood organosolv lignins produced in two different reactor systems",
+   "url": "https://nva.sikt.no/registration/0198cc8d2299-a688e72c-98c6-4429-8dfe-56ece82134c0",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Prajin Joseph",
+    "Mihaela Tanase-Opedal",
+    "Størker T. Moe"
+   ],
+   "date": "2023",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Ligninvalorisering ved bruk av enzymatiske cocktailer",
+   "url": "https://nva.sikt.no/registration/019909af5921-b578663c-a17f-4300-8781-1d9e1606225b",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeMaster",
+   "people": [
+    "Morten Sørlie",
+    "Anne Grethe Hamre",
+    "Susann Trondsen"
+   ],
+   "date": "2018",
+   "score": 7,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Lignin-to-liquid-solvolysis (LtL) of organosolv extracted lignin",
+   "url": "https://nva.sikt.no/registration/0198cc67d885-b29c1f24-c1c6-4da9-98b8-44a8bc4c02a4",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Camilla Løhre",
+    "Gro-Anita Aakre Laugerud",
+    "Wouter J. J. Huijgen"
+   ],
+   "date": "2018",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Microbial biogas production from hydrolysis lignin: Insight into lignin structural changes",
+   "url": "https://nva.sikt.no/registration/0198cc9433bf-39a7d1aa-22f4-4795-a4fe-690e1e272def",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Daniel Girma Mulat",
+    "Janka Dibdiakova",
+    "Svein Jarle Horn"
+   ],
+   "date": "2018",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Characterization of Pseudo-Lignin from Steam Exploded Birch",
+   "url": "https://nva.sikt.no/registration/0198cc6865fe-4f9d2983-3662-4e61-b9b1-3cce9a3d23f8",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Ida Synnøve Aarum",
+    "Hanne Marie Devle",
+    "Dag Ekeberg"
+   ],
+   "date": "2018",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Composition of lignin-to-liquid solvolysis oils from lignin extracted in a semi-continuous organosolv process",
+   "url": "https://nva.sikt.no/registration/0198cc87d3a8-ac339735-7a51-4531-9fda-1189d8952fde",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Camilla Løhre",
+    "Hilde Vik Halleraker",
+    "Tanja Barth"
+   ],
+   "date": "2017",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Catalytic upgrading of co-pyrolysis oils from bisphenol A polycarbonate and lignins",
+   "url": "https://nva.sikt.no/registration/0198cc93428e-1cb194ce-1791-46d2-a2f0-b3c9c2a52ead",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Mihai Brebu",
+    "Tarja Tamminen",
+    "Lenka Hannevold"
+   ],
+   "date": "2014",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "norsk forskning",
+   "title": "Towards a lignincellulosic biorefinery: Direct one-step conversion of lignin to hydrogen-enriched biofuel",
+   "url": "https://nva.sikt.no/registration/0198cc7e083d-974ca1df-aff9-4597-a4f8-e33b5f15eb90",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Mike Kleinert",
+    "Tanja Barth"
+   ],
+   "date": "2008",
+   "score": 7,
+   "via": "NVA"
+  },
+  {
+   "track": "biomasse",
+   "kind": "artikkel",
+   "title": "Targeting a competing electron transfer pathway in a fungal dye-decolorizing peroxidase enhances peroxide tolerance and oxidation of lignocellulosic substrates.",
+   "url": "https://doi.org/10.1016/j.biortech.2026.136359",
+   "source": "Bioresour Technol",
+   "date": "2026-11-26",
+   "score": 5,
+   "open_access": false,
+   "doi": "10.1016/j.biortech.2026.136359",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "biomasse",
+   "kind": "artikkel",
+   "title": "Glucose-Methanol-Choline Oxidoreductases in Lignocellulosic Biomass Valorization: From Structure-Function Relationships to Engineered Biocatalysts.",
+   "url": "https://doi.org/10.3390/molecules31224158",
+   "source": "Molecules",
+   "date": "2026-11-17",
+   "score": 6,
+   "open_access": true,
+   "doi": "10.3390/molecules31224158",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "biomasse",
+   "kind": "artikkel",
+   "title": "Magnetic Polymeric Hybrid Microspheres as Adsorbent Supports for Laccase Immobilization.",
+   "url": "https://doi.org/10.3390/polym18222821",
+   "source": "Polymers (Basel)",
+   "date": "2026-11-11",
+   "score": 5,
+   "open_access": true,
+   "doi": "10.3390/polym18222821",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "biomasse",
+   "kind": "artikkel",
+   "title": "Heat shock transcription factor splicing variant TtHSF2β-I regulates lignocellulose and lignin-related compound degradation in Trametes trogii S0301.",
+   "url": "https://doi.org/10.1016/j.biortech.2026.135536",
+   "source": "Bioresour Technol",
+   "date": "2026-07-31",
+   "score": 10,
+   "open_access": false,
+   "doi": "10.1016/j.biortech.2026.135536",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "biomasse",
+   "kind": "artikkel",
+   "title": "Structure-informed engineering of a laccase with enhanced catalytic activity and thermostability for facilitating lignocellulosic biomass saccharification.",
+   "url": "https://doi.org/10.1016/j.biortech.2026.135474",
+   "source": "Bioresour Technol",
+   "date": "2026-07-24",
+   "score": 9,
+   "open_access": false,
+   "doi": "10.1016/j.biortech.2026.135474",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "The Pseudomonas ligninolytic catalytic network reveals the importance of auxiliary enzymes in lignin biocatalysts",
+   "url": "https://doi.org/10.1073/pnas.2417343122",
+   "source": "Proceedings of the National Academy of Sciences",
+   "date": "2025-01-24",
+   "score": 8,
+   "cited_by": 40,
+   "open_access": true,
+   "doi": "10.1073/pnas.2417343122",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Enzyme immobilization advances: a key to unlocking renewable bioenergy potential",
+   "url": "https://doi.org/10.1039/d5gc03388h",
+   "source": "Green Chemistry",
+   "date": "2025-01-01",
+   "score": 5,
+   "cited_by": 77,
+   "open_access": true,
+   "doi": "10.1039/d5gc03388h",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Tyrosinases: a family of copper-containing metalloenzymes",
+   "url": "https://doi.org/10.1007/s40828-024-00195-y",
+   "source": "ChemTexts",
+   "date": "2024-11-30",
+   "score": 5,
+   "cited_by": 62,
+   "open_access": true,
+   "doi": "10.1007/s40828-024-00195-y",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Revisiting the activity of two poly(vinyl chloride)- and polyethylene-degrading enzymes",
+   "url": "https://doi.org/10.1038/s41467-024-52665-z",
+   "source": "Nature Communications",
+   "date": "2024-10-01",
+   "score": 5,
+   "cited_by": 85,
+   "open_access": true,
+   "doi": "10.1038/s41467-024-52665-z",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Mutational dissection of a hole hopping route in a lytic polysaccharide monooxygenase (LPMO)",
+   "url": "https://doi.org/10.1038/s41467-024-48245-w",
+   "source": "Nature Communications",
+   "date": "2024-05-10",
+   "score": 4,
+   "cited_by": 45,
+   "open_access": true,
+   "doi": "10.1038/s41467-024-48245-w",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Fungal systems for lignocellulose deconstruction: From enzymatic mechanisms to hydrolysis optimization",
+   "url": "https://doi.org/10.1111/gcbb.13130",
+   "source": "GCB Bioenergy",
+   "date": "2024-04-11",
+   "score": 8,
+   "cited_by": 81,
+   "open_access": true,
+   "doi": "10.1111/gcbb.13130",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Lytic polysaccharide monooxygenase synergized with lignin-degrading enzymes for efficient lignin degradation",
+   "url": "https://doi.org/10.1016/j.isci.2023.107870",
+   "source": "iScience",
+   "date": "2023-09-09",
+   "score": 8,
+   "cited_by": 40,
+   "open_access": true,
+   "doi": "10.1016/j.isci.2023.107870",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "biomasse",
+   "kind": "mest sitert",
+   "title": "Bioprocess development for the production of xylooligosaccharide prebiotics from agro-industrial lignocellulosic waste",
+   "url": "https://doi.org/10.1016/j.heliyon.2023.e18316",
+   "source": "Heliyon",
+   "date": "2023-07-01",
+   "score": 4,
+   "cited_by": 49,
+   "open_access": true,
+   "doi": "10.1016/j.heliyon.2023.e18316",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "norsk forskning",
+   "title": "Kan vi bruke enzymer til å resirkulere plast?",
+   "url": "https://nva.sikt.no/registration/019b36a2a248-b63efa1c-e5ca-4403-a507-ea9b3def2675",
+   "source": "Nasjonalt vitenarkiv (NVA) · Lecture",
+   "people": [
+    "Gustav Vaaje-Kolstad"
+   ],
+   "date": "2025",
+   "score": 9,
+   "via": "NVA"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "norsk forskning",
+   "title": "Tuning PET-hydrolytic activity of Fusarium solani pisi cutinase variants through enzyme engineering, kinetic analysis, and addition of α-cyclodextrin",
+   "url": "https://nva.sikt.no/registration/0198e9cc2fb0-a53920ff-d6b5-44fc-abd2-d6a10cfd45ab",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeMaster",
+   "people": [
+    "Gaston Courtade",
+    "Susanne Hansen Troøyen",
+    "Amalie Rosfjord Eggesbø"
+   ],
+   "date": "2025",
+   "score": 6,
+   "via": "NVA"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "norsk forskning",
+   "title": "Creation of novel PET-degrading enzymes with machine learning and the development of a screening assay in Vibrio natriegens",
+   "url": "https://nva.sikt.no/registration/01a0612d4fa9-b765a615-ca75-4b01-892c-1b8597d6f9d4",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeMaster",
+   "people": [
+    "Courtade, Gaston",
+    "Troøyen, Susanne Hansen",
+    "Luciano, Davide"
+   ],
+   "date": "2024",
+   "score": 8,
+   "via": "NVA"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "norsk forskning",
+   "title": "Using carbohydrates to improve a hypothetical process for the enzymatic degradation of PET",
+   "url": "https://nva.sikt.no/registration/0198e9c34a9b-4cf51b6e-1869-4e4b-ba9f-6ce2c7fadf4b",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeMaster",
+   "people": [
+    "Gaston Courtade",
+    "Finn Lillelund Aachmann",
+    "Asle Hammer Berget"
+   ],
+   "date": "2023",
+   "score": 6,
+   "via": "NVA"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "norsk forskning",
+   "title": "Ny bioteknologi for enzymatisk resirkulering av plast",
+   "url": "https://nva.sikt.no/registration/0198cc76eb77-8430ebb7-36e2-4a5a-a148-8658a29dd843",
+   "source": "Nasjonalt vitenarkiv (NVA) · Lecture",
+   "people": [
+    "Gustav Vaaje-Kolstad"
+   ],
+   "date": "2022",
+   "score": 6,
+   "via": "NVA"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "norsk forskning",
+   "title": "Assessing the potential of Norwegian fungal isolates for biodegrading low-density polyethylene (LDPE)",
+   "url": "https://nva.sikt.no/registration/019909ac4a17-65feb5bf-86da-415c-85c0-b4efa40f563f",
+   "source": "Nasjonalt vitenarkiv (NVA) · DegreeMaster",
+   "people": [
+    "Hege Divon",
+    "Hanne Ida Skaar",
+    "Jan Ola Fodnes"
+   ],
+   "date": "2022",
+   "score": 6,
+   "via": "NVA"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Immobilization to Polymer Brush Supports Protects Enzymes From Agitation-Induced Interfacial Inactivation.",
+   "url": "https://doi.org/10.1002/bit.70453",
+   "source": "Biotechnol Bioeng",
+   "date": "2026-11-30",
+   "score": 6,
+   "open_access": false,
+   "doi": "10.1002/bit.70453",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Multi-strategy engineering boosting soluble expression of PET hydrolase in E. coli.",
+   "url": "https://doi.org/10.1016/j.biortech.2026.136341",
+   "source": "Bioresour Technol",
+   "date": "2026-11-24",
+   "score": 5,
+   "open_access": false,
+   "doi": "10.1016/j.biortech.2026.136341",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Biodegradation of corn stover cuticle by Streptomyces griseorubens CUT-1: Performance, key enzymes, and metabolic pathway.",
+   "url": "https://doi.org/10.1007/s11274-026-05426-7",
+   "source": "World J Microbiol Biotechnol",
+   "date": "2026-11-21",
+   "score": 10,
+   "open_access": false,
+   "doi": "10.1007/s11274-026-05426-7",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Enzymatic degradation of a polyester-based thermoset composite resin by an engineered cutinase from Fusarium solani .",
+   "url": "https://doi.org/10.1126/sciadv.aej7906",
+   "source": "Sci Adv",
+   "date": "2026-11-20",
+   "score": 6,
+   "open_access": true,
+   "doi": "10.1126/sciadv.aej7906",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Microplastic-degrading enzymes: polymer-specific evidence, molecular mechanisms, multi-omics discovery and biodegradation validation.",
+   "url": "https://doi.org/10.1007/s10532-026-10408-5",
+   "source": "Biodegradation",
+   "date": "2026-11-17",
+   "score": 11,
+   "open_access": false,
+   "doi": "10.1007/s10532-026-10408-5",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Advances and Potential of Endophytic Fungi for Microplastic Biodegradation.",
+   "url": "https://doi.org/10.3390/jof12110862",
+   "source": "J Fungi (Basel)",
+   "date": "2026-11-16",
+   "score": 8,
+   "open_access": true,
+   "doi": "10.3390/jof12110862",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Development of a Vibrio natriegens -Based Plate-Clearing Assay for Rapid Screening of PET-Hydrolyzing Enzymes.",
+   "url": "https://doi.org/10.1021/acsomega.6c05931",
+   "source": "ACS Omega",
+   "date": "2026-11-05",
+   "score": 6,
+   "open_access": true,
+   "doi": "10.1021/acsomega.6c05931",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "artikkel",
+   "title": "Rational design of IsPETase variant toward efficient poly(ethylene terephthalate) ambient degradation.",
+   "url": "https://doi.org/10.1016/j.biortech.2026.135499",
+   "source": "Bioresour Technol",
+   "date": "2026-07-24",
+   "score": 7,
+   "open_access": false,
+   "doi": "10.1016/j.biortech.2026.135499",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "The reaction mechanism of the Ideonella sakaiensis PETase enzyme",
+   "url": "https://doi.org/10.1038/s42004-024-01154-x",
+   "source": "Communications Chemistry",
+   "date": "2024-03-27",
+   "score": 8,
+   "cited_by": 133,
+   "open_access": true,
+   "doi": "10.1038/s42004-024-01154-x",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Computational redesign of a hydrolase for nearly complete PET depolymerization at industrially relevant high-solids loading",
+   "url": "https://doi.org/10.1038/s41467-024-45662-9",
+   "source": "Nature Communications",
+   "date": "2024-02-15",
+   "score": 4,
+   "cited_by": 254,
+   "open_access": true,
+   "doi": "10.1038/s41467-024-45662-9",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Natural diversity screening, assay development, and characterization of nylon-6 enzymatic depolymerization",
+   "url": "https://doi.org/10.1038/s41467-024-45523-5",
+   "source": "Nature Communications",
+   "date": "2024-02-09",
+   "score": 6,
+   "cited_by": 129,
+   "open_access": true,
+   "doi": "10.1038/s41467-024-45523-5",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Microbial decomposition of biodegradable plastics on the deep-sea floor",
+   "url": "https://doi.org/10.1038/s41467-023-44368-8",
+   "source": "Nature Communications",
+   "date": "2024-01-26",
+   "score": 7,
+   "cited_by": 229,
+   "open_access": true,
+   "doi": "10.1038/s41467-023-44368-8",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Catalytic depolymerization of polyester plastics toward closed-loop recycling and upcycling",
+   "url": "https://doi.org/10.1039/d3gc04174c",
+   "source": "Green Chemistry",
+   "date": "2024-01-01",
+   "score": 8,
+   "cited_by": 140,
+   "open_access": true,
+   "doi": "10.1039/d3gc04174c",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Assessment of Four Engineered PET Degrading Enzymes Considering Large-Scale Industrial Applications",
+   "url": "https://doi.org/10.1021/acscatal.3c02922",
+   "source": "ACS Catalysis",
+   "date": "2023-09-26",
+   "score": 7,
+   "cited_by": 293,
+   "open_access": true,
+   "doi": "10.1021/acscatal.3c02922",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Discovery and rational engineering of PET hydrolase with both mesophilic and thermophilic PET hydrolase properties",
+   "url": "https://doi.org/10.1038/s41467-023-40233-w",
+   "source": "Nature Communications",
+   "date": "2023-07-28",
+   "score": 4,
+   "cited_by": 157,
+   "open_access": true,
+   "doi": "10.1038/s41467-023-40233-w",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "sirkularitet",
+   "kind": "mest sitert",
+   "title": "Depolymerization of polyesters by a binuclear catalyst for plastic recycling",
+   "url": "https://doi.org/10.1038/s41893-023-01118-4",
+   "source": "Nature Sustainability",
+   "date": "2023-05-01",
+   "score": 8,
+   "cited_by": 349,
+   "open_access": true,
+   "doi": "10.1038/s41893-023-01118-4",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "nyhet",
+   "title": "Gammel hemmelighet avslørt: Derfor blir sement fra Romerriket sterkere med tiden",
+   "url": "https://www.forskning.no/bygningsmaterialer-romerriket-teknologi/gammel-hemmelighet-avslort-derfor-blir-sement-fra-romerriket-sterkere-med-tiden/2707964",
+   "source": "forskning.no · teknologi",
+   "date": "2026-09-14",
+   "score": 4,
+   "lang": "no"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "norsk forskning",
+   "title": "Climate impact of BioZEment in the construction of residential buildings in Norway",
+   "url": "https://nva.sikt.no/registration/0198cc410b8d-5ab4a382-a847-4c78-ad77-8e78b0c425bd",
+   "source": "Nasjonalt vitenarkiv (NVA) · ReportResearch",
+   "people": [
+    "Olivia Cintas",
+    "Frida Røyne",
+    "Nadia Al-Ayish"
+   ],
+   "date": "2020",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "norsk forskning",
+   "title": "Towards a low CO2 emission building material employing bacterial metabolism (2/2): Prospects for global warming potential reduction in the concrete industry",
+   "url": "https://nva.sikt.no/registration/0198cc7002da-6fed33c0-9125-40c4-90e5-54bde5bb224b",
+   "source": "Nasjonalt vitenarkiv (NVA) · AcademicArticle",
+   "people": [
+    "Anders Myhr",
+    "Frida Røyne",
+    "Andreas Saur Brandtsegg"
+   ],
+   "date": "2019",
+   "score": 7,
+   "via": "NVA"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "norsk forskning",
+   "title": "BioZEment 2.0: Towards a low CO2 emission building material employing bacterial metabolism",
+   "url": "https://nva.sikt.no/registration/0198cc441e70-7b5db8d1-13b9-46ce-a261-efad50d4a780",
+   "source": "Nasjonalt vitenarkiv (NVA) · ConferencePoster",
+   "people": [
+    "Anja Røyne",
+    "Yi Jing Phua",
+    "Ina Grosås Eikjeland"
+   ],
+   "date": "2018",
+   "score": 8,
+   "via": "NVA"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "norsk forskning",
+   "title": "Life Cycle Assessment of BioZEment – concrete production based on bacteria",
+   "url": "https://nva.sikt.no/registration/0198cc4c1bf0-950c0b98-abc8-4f87-9363-be8c6e9353e1",
+   "source": "Nasjonalt vitenarkiv (NVA) · ReportResearch",
+   "people": [
+    "Frida Røyne"
+   ],
+   "date": "2017",
+   "score": 9,
+   "via": "NVA"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "norsk forskning",
+   "title": "BioZEment 2.0: Construction materials made by bacteria",
+   "url": "https://nva.sikt.no/registration/0198cc782b09-aac5c4d4-a266-4cce-98d6-0cda0a550b8b",
+   "source": "Nasjonalt vitenarkiv (NVA) · ConferenceLecture",
+   "people": [
+    "Anja Røyne"
+   ],
+   "date": "2017",
+   "score": 8,
+   "via": "NVA"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "norsk forskning",
+   "title": "Fra biosement til den nye antibiotikaen: Her er bioteknologiene det skal forskes mer på i Norge",
+   "url": "https://nva.sikt.no/registration/0198cc8cb718-db89512e-2418-4f43-af4a-c49ea45bda82",
+   "source": "Nasjonalt vitenarkiv (NVA) · MediaInterview",
+   "people": [
+    "Trygve Brautaset",
+    "Odd Richard Valmot"
+   ],
+   "date": "2017",
+   "score": 5,
+   "via": "NVA"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "artikkel",
+   "title": "The Biomineralization Technology: An Advanced Strategy for Biomedical Engineering.",
+   "url": "https://doi.org/10.1021/acsami.6c12882",
+   "source": "ACS Appl Mater Interfaces",
+   "date": "2026-12-02",
+   "score": 5,
+   "open_access": false,
+   "doi": "10.1021/acsami.6c12882",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "artikkel",
+   "title": "Microbially Induced Carbonate Precipitation for Metal(Loid) Immobilization in Contaminated Soils: Microbial Pathways, Immobilization Mechanisms, Environmental Controls, and Mineral Stability.",
+   "url": "https://doi.org/10.1111/1462-2920.70516",
+   "source": "Environ Microbiol",
+   "date": "2026-12-01",
+   "score": 5,
+   "open_access": false,
+   "doi": "10.1111/1462-2920.70516",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "artikkel",
+   "title": "Engineered Yarrowia lipolytica for sustainable heavy metal bioremediation via enhanced alkaline phosphatase-driven biomineralization.",
+   "url": "https://doi.org/10.1016/j.engmic.2026.100310",
+   "source": "Eng Microbiol",
+   "date": "2026-10-23",
+   "score": 5,
+   "open_access": true,
+   "doi": "10.1016/j.engmic.2026.100310",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "artikkel",
+   "title": "Microbial biofilms promote biomineralization and reduce leaf decay under controlled ionic conditions.",
+   "url": "https://doi.org/10.1016/j.bioflm.2026.100403",
+   "source": "Biofilm",
+   "date": "2026-10-02",
+   "score": 5,
+   "open_access": true,
+   "doi": "10.1016/j.bioflm.2026.100403",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "artikkel",
+   "title": "A multi-modal profiling workflow of transcriptomics and biomineralization demonstrated on a tooth-on-chip model.",
+   "url": "https://doi.org/10.1016/j.mex.2026.104137",
+   "source": "MethodsX",
+   "date": "2026-08-31",
+   "score": 5,
+   "open_access": true,
+   "doi": "10.1016/j.mex.2026.104137",
+   "via": "Europe PMC"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Cyclic liquefaction resistance of MICP- and EICP-treated sand in simple shear conditions: a benchmarking with the critical state of untreated sand",
+   "url": "https://doi.org/10.1007/s11440-023-02222-7",
+   "source": "Acta Geotechnica",
+   "date": "2024-02-16",
+   "score": 4,
+   "cited_by": 41,
+   "open_access": true,
+   "doi": "10.1007/s11440-023-02222-7",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Biomineralization of soil with crude soybean urease using different calcium salts",
+   "url": "https://doi.org/10.1016/j.jrmge.2023.09.033",
+   "source": "Journal of Rock Mechanics and Geotechnical Engineering",
+   "date": "2024-01-26",
+   "score": 6,
+   "cited_by": 39,
+   "open_access": true,
+   "doi": "10.1016/j.jrmge.2023.09.033",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Reductions in Hydraulic Conductivity of Sands Caused by Microbially Induced Calcium Carbonate Precipitation",
+   "url": "https://doi.org/10.1061/jggefk.gteng-11570",
+   "source": "Journal of Geotechnical and Geoenvironmental Engineering",
+   "date": "2023-11-21",
+   "score": 4,
+   "cited_by": 53,
+   "open_access": true,
+   "doi": "10.1061/jggefk.gteng-11570",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Meter-scale MICP improvement of medium graded very gravelly sands: Lab measurement, transport modelling, mechanical and microstructural analysis",
+   "url": "https://doi.org/10.1016/j.enggeo.2023.107275",
+   "source": "Engineering Geology",
+   "date": "2023-09-01",
+   "score": 4,
+   "cited_by": 50,
+   "open_access": true,
+   "doi": "10.1016/j.enggeo.2023.107275",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Garlic extract addition for soil improvement at various temperatures using enzyme-induced carbonate precipitation (EICP) method",
+   "url": "https://doi.org/10.1016/j.jrmge.2023.03.018",
+   "source": "Journal of Rock Mechanics and Geotechnical Engineering",
+   "date": "2023-07-08",
+   "score": 4,
+   "cited_by": 39,
+   "open_access": true,
+   "doi": "10.1016/j.jrmge.2023.03.018",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Reduction of rainfall infiltration in soil slope using a controllable biocementation method",
+   "url": "https://doi.org/10.1016/j.bgtech.2023.100023",
+   "source": "Biogeotechnics",
+   "date": "2023-06-01",
+   "score": 4,
+   "cited_by": 39,
+   "open_access": true,
+   "doi": "10.1016/j.bgtech.2023.100023",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Application of Microbially Induced Calcite Precipitation (MICP) technology in construction materials: A comprehensive review of waste stream contributions",
+   "url": "https://doi.org/10.1016/j.conbuildmat.2023.131546",
+   "source": "Construction and Building Materials",
+   "date": "2023-05-09",
+   "score": 5,
+   "cited_by": 153,
+   "open_access": true,
+   "doi": "10.1016/j.conbuildmat.2023.131546",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Microbial‑induced carbonate precipitation (MICP) technology: a review on the fundamentals and engineering applications",
+   "url": "https://doi.org/10.1007/s12665-023-10899-y",
+   "source": "Environmental Earth Sciences",
+   "date": "2023-04-26",
+   "score": 7,
+   "cited_by": 351,
+   "open_access": true,
+   "doi": "10.1007/s12665-023-10899-y",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Production of biocement using steel slag",
+   "url": "https://doi.org/10.1016/j.conbuildmat.2023.131365",
+   "source": "Construction and Building Materials",
+   "date": "2023-04-14",
+   "score": 4,
+   "cited_by": 40,
+   "open_access": false,
+   "doi": "10.1016/j.conbuildmat.2023.131365",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "New non-ureolytic heterotrophic microbial induced carbonate precipitation for suppression of sand dune wind erosion",
+   "url": "https://doi.org/10.1038/s41598-023-33070-w",
+   "source": "Scientific Reports",
+   "date": "2023-04-10",
+   "score": 4,
+   "cited_by": 63,
+   "open_access": true,
+   "doi": "10.1038/s41598-023-33070-w",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Microbially induced carbonate precipitation (MICP) for soil strengthening: A comprehensive review",
+   "url": "https://doi.org/10.1016/j.bgtech.2023.100002",
+   "source": "Biogeotechnics",
+   "date": "2023-03-01",
+   "score": 7,
+   "cited_by": 381,
+   "open_access": true,
+   "doi": "10.1016/j.bgtech.2023.100002",
+   "via": "OpenAlex"
+  },
+  {
+   "track": "mineralisering",
+   "kind": "mest sitert",
+   "title": "Soil bio-cementation treatment strategies: state-of-the-art review",
+   "url": "https://doi.org/10.1680/jgere.22.00051",
+   "source": "Geotechnical Research",
+   "date": "2023-01-30",
+   "score": 4,
+   "cited_by": 53,
+   "open_access": true,
+   "doi": "10.1680/jgere.22.00051",
+   "via": "OpenAlex"
+  }
+ ]
+}
