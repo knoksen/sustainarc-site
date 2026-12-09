@@ -31,7 +31,14 @@ Rollback: `sudo rsync -a --delete "$WEBROOT.bak-<date>/" "$WEBROOT/"`.
 `tools/` does not need to be public. If it is copied into the web root, block it in nginx:
 `location ^~ /tools/ { deny all; }`
 
-## Nightly research feed
+## Vercel (live since 2026-12-09)
+
+- Test site: https://sustainarc-biolab.vercel.app (project `sustainarc-biolab`, built from GitHub `knoksen/sustainarc-site`, branch `biolab-v2`, root `biolab/`).
+- Feed endpoint: https://sustainarc-biolab.vercel.app/api/feed (CDN cache 12 h, 30 min when a source failed; daily Vercel cron 02:15 UTC). CORS allows biolab.jarlhalla.com.
+- `app.js` reads the Vercel feed first and falls back to `data/feed.json`, so the VPS needs no cron.
+- To serve biolab.jarlhalla.com from Vercel instead: add the domain to the Vercel project and change the DNS record (needs Jarle's approval).
+
+## Nightly research feed (optional on the VPS)
 
 `tools/update_feed.py` (Python 3, standard library only) reads forskning.no, TU (SINTEF) and sciencenorway.no RSS, Nasjonalt vitenarkiv (NVA), Europe PMC and OpenAlex, scores items against the three tracks and writes `data/feed.json` atomically.
 
