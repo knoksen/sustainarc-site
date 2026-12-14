@@ -1,11 +1,11 @@
 {
  "slug": "biogenic-carbon-timber-tek17-eu-carbon-storage",
- "title": "The Carbon in the Timber: Why Norway's New Climate Limits Leave It Out, and What the EU Is Drafting Instead",
+ "title": "The Carbon in the Timber: Norway's New Climate Limits, the EPD and the EU's Draft Storage Certificate",
  "seo_title": "Biogenic Carbon: TEK17 Limits and EU Storage Rules",
- "description": "Norway's new TEK17 climate limits leave out carbon stored in timber. The EU is drafting a separate certificate for it. What each rule does and what to record.",
- "dek": "From January 2027, Norwegian buildings get limit values for material emissions, and the carbon stored in wood does not count. In Brussels, a draft methodology would certify that same carbon as temporary storage. The two systems answer different questions.",
- "date": "2026-12-17",
- "updated": "2026-12-17",
+ "description": "Norway's new TEK17 climate limits do not yet credit carbon stored in wood. The EU is drafting a separate certificate. What each rule does and what to record.",
+ "dek": "From January 2027, Norwegian buildings get limit values for material emissions. How the carbon stored in wood should count is still to be decided. In Brussels, a draft methodology would certify that same carbon as temporary storage. The two systems answer different questions.",
+ "date": "2026-12-14",
+ "updated": "2026-12-14",
  "minutes": 9,
  "tags": [
   "Biogenic carbon",
@@ -15,13 +15,13 @@
   "CRCF"
  ],
  "image": "biogenic-carbon",
- "image_alt": "Illustration of one timber building assessed in three separate ledgers: the TEK17 climate account without biogenic carbon, the EPD with uptake and release, and an EU storage certificate over at least 35 years",
- "no_title": "Karbonet i treverket: Hvorfor de nye klimakravene i TEK17 holder det utenfor, og hva EU utarbeider i stedet",
- "no_summary": "Fra 1. januar 2027 får byggteknisk forskrift grenseverdier for klimaavtrykket fra materialer, og kravet til klimagassregnskap utvides. Karbonet som er lagret i treprodukter, teller ikke med. Regjeringen skriver at dette kan vurderes senere, når næringen har fått mer erfaring. Samtidig har EU-kommisjonen lagt fram et utkast til metode for å sertifisere biogent karbon lagret i bygninger under forordningen om karbonfjerning (CRCF). Artikkelen forklarer hvorfor DiBK foreslo å holde biogent karbon utenfor, hva tallet −1/+1 i en EPD betyr, hva EU-utkastet går ut på og hvilken status det har, og hvilke opplysninger prosjekter bør ta vare på allerede nå.",
- "no_dek": "Hvorfor karbonlageret i tre ikke teller i de nye klimakravene, og hva EUs utkast til lagringssertifikat betyr."
+ "image_alt": "Illustration of one timber building assessed in three separate ledgers: the TEK17 climate account where biogenic carbon is not credited, the EPD with uptake and release, and an EU storage certificate over at least 35 years",
+ "no_title": "Karbonet i treverket: Nye klimakrav i TEK17, EPD-en og EUs utkast til lagringssertifikat",
+ "no_summary": "Fra 1. januar 2027 får byggteknisk forskrift grenseverdier for klimaavtrykket fra materialer, og kravet til klimagassregnskap utvides. Regjeringen skriver at det skal vurderes senere hvordan karbonlagring i treprodukter skal telle med, når næringen har fått mer erfaring. Samtidig har EU-kommisjonen lagt fram et utkast til metode for å sertifisere biogent karbon lagret i bygninger under forordningen om karbonfjerning (CRCF). Artikkelen forklarer hvorfor DiBK i høringen foreslo å holde biogent karbon utenfor, hva tallet −1/+1 i en EPD betyr, hva EU-utkastet går ut på og hvilken status det har, og hvilke opplysninger prosjekter bør ta vare på allerede nå.",
+ "no_dek": "Hvordan karbonlageret i tre behandles i de nye klimakravene, i EPD-en og i EUs utkast til lagringssertifikat."
 }
 ---
-Open the environmental product declaration (EPD) for a cross-laminated timber panel and the production stage often shows a negative number. Put the same panel into a Norwegian climate account and that negative number disappears. From 1 January 2027 the account will also be compared with a limit value. Meanwhile the European Commission is drafting a voluntary certificate that would treat the carbon in the same panel as stored carbon, with a duration and a monitoring period.
+Open the environmental product declaration (EPD) for a cross-laminated timber panel and the production stage often shows a negative number. Put the same panel into a Norwegian climate account and that negative number is not credited. From 1 January 2027 the account will also be compared with a limit value. Meanwhile the European Commission is drafting a voluntary certificate that would treat the carbon in the same panel as stored carbon, with a duration and a monitoring period.
 
 These are not three versions of one truth. They are three ledgers that answer different questions. This article explains what each one counts at the time of writing (December 2026), and what a project should record so that it can use all three later.
 
@@ -37,13 +37,13 @@ On 8 December 2026 the government and the Norwegian Building Authority (DiBK) an
 
 The government writes that the final requirements are milder than those on hearing, especially for small houses [2]. Neither announcement gives the final limit values, and at the time of writing we have not read the adopted regulation text, so this article gives no figures. Check the final text on Lovdata before using numbers in a project.
 
-On wood, the government's statement is short. It will be relevant to consider how carbon storage in wood products (biogenic carbon) should count, and further development will be considered when the industry has gained more experience [2]. In other words: not now.
+On wood, the government's statement is short. It will be relevant to consider how carbon storage in wood products (biogenic carbon) should count, and further development will be considered when the industry has gained more experience [2]. In other words: not now. According to NHO Byggenæringen, a disputed formulation in the original proposal on how carbon stored in wood and other bio-based materials is treated has been removed [13]. Neither announcement says what replaced it, and the calculation now follows NS 3720:2026, which we have not reviewed.
 
-## Why the climate account leaves biogenic carbon out
+## Why the hearing proposed leaving biogenic carbon out
 
 The hearing note of February 2026 proposed writing it into § 17-1: the climate account shall not include biogenic carbon [3]. DiBK gave two reasons. NS 3720, as it stood, did not make it possible to adapt the method to only a selection of life-cycle stages. And the rule would make sure that all accounts treat biogenic carbon the same way. The note adds that this was already stated in the directorate's guide to climate accounts and is regarded as industry practice [3].
 
-The first reason is the important one. In the hearing proposal, the account and the limit values cover production, transport, construction and replacements, not the end-of-life stage [3]. The cut-off explains the exclusion.
+The first reason is the important one. In the hearing proposal, the account and the limit values cover production, transport, construction and replacements, not the end-of-life stage [3]. The cut-off explains the proposed exclusion, and it matters whatever wording was finally adopted.
 
 ## What the −1/+1 in an EPD means
 
@@ -51,9 +51,9 @@ European EPDs for construction products follow EN 15804, which uses what is ofte
 
 Over a full life cycle the two cancel out. The problem arises when only part of the life cycle is counted. A 2020 review in *Buildings and Cities* compared methods for biogenic carbon and found that −1/+1 methods "can lead to net negative results" when the system boundary stops early [4]. In the authors' case study, the whole-life result was the same under the −1/+1 and the carbon-neutral (0/0) approach, 20.7 kg CO₂e per m² per year. For the production and construction stages alone, however, the result was 6.58 under 0/0 and 1.92 under −1/+1. The difference had been moved to the end of life [4].
 
-That is the risk DiBK avoided. A limit value that counts the −1 in production but not the +1 at end of life would reward timber for a release that is outside the boundary. The same review also notes that neither convention captures timing. Its preferred dynamic method, which accounts for when emissions occur, gave a higher result than both, 26.67 kg CO₂e per m² per year [4].
+That is the risk DiBK wanted to avoid. A limit value that counts the −1 in production but not the +1 at end of life would reward timber for a release that is outside the boundary. The same review also notes that neither convention captures timing. Its preferred dynamic method, which accounts for when emissions occur, gave a higher result than both, 26.67 kg CO₂e per m² per year [4].
 
-Our reading: leaving biogenic carbon out of the Norwegian account is a consistent choice for a rule that stops before end of life. It is not a statement that the carbon in timber has no value. It means the account was not built to measure it.
+Our reading: as long as the Norwegian account stops before end of life, crediting the −1 alone would bias the result. Not crediting it is not a statement that the carbon in timber has no value. It means the account was not built to measure it.
 
 ## The EU route: a certificate for carbon stored in buildings
 
@@ -71,7 +71,7 @@ A technical assessment paper prepared for the Commission's expert group in Novem
 
 | Ledger | Question it answers | Biogenic carbon |
 | --- | --- | --- |
-| TEK17 climate account and limit value | How large are the material emissions, compared with a limit? | Not included (hearing proposal [3]; deferral confirmed [2]) |
+| TEK17 climate account and limit value | How large are the material emissions, compared with a limit? | Not credited at present; how it should count is to be considered later [2][3][13] |
 | EPD (EN 15804) | What does this product emit and take up over its life cycle? | −1 at production, +1 at end of life [4] |
 | CRCF storage certificate (draft) | How much carbon does this building keep out of the atmosphere, for how long? | The subject itself, after deducting A1–A5 emissions and a baseline [9][10] |
 
@@ -81,7 +81,7 @@ Mixing them causes most of the confusion. A negative A1–A3 value from an EPD i
 
 These are our recommendations, not requirements.
 
-1. **Keep the TEK17 account clean.** Follow the rule and NS 3720:2026, without biogenic carbon. Do not net it off in summaries to clients or the municipality.
+1. **Keep the TEK17 account clean.** Follow the regulation and NS 3720:2026 exactly as they treat biogenic carbon, and report stored carbon separately. Do not net it off in summaries to clients or the municipality.
 2. **Store biogenic carbon in a separate column.** EPDs report the biogenic carbon content of the product separately [10]. Carry that value per product, linked to the same quantities and element IDs as the climate account. If the account comes from a BIM model, the work is small. We describe the model checks in [Seven Checks Before Your BIM Model Becomes a TEK17 Climate Account](https://sustainarc.jarlhalla.com/articles/lca-ready-bim-tek17-climate-account-checks/).
 3. **Write down the end-of-life assumption.** Storage only has value if the carbon stays put. Record how timber elements are fixed and how they can be taken out, so that reuse is a realistic scenario and not an assumption.
 4. **Keep sourcing documentation.** Any certification of biogenic storage will ask where the wood came from. Commentators have asked for the draft's sourcing criteria to be made more specific [11]. Chain-of-custody documents are cheap to keep at delivery and hard to find later.
@@ -107,3 +107,4 @@ Through Taksdal Bygg Teknisk we can help project teams set up climate accounts u
 10. Viegand Maagøe for DG CLIMA. [Technical Assessment Paper for long-term temporary biogenic carbon storage in buildings](https://www.bmluk.gv.at/dam/jcr:ac3dfa10-1579-4e21-9909-aae7da01d88a/Technical%20Assessment%20Paper%20for%20long-term%20temporary%20biogenic%20carbon%20.pdf). Version 1.0 for the Carbon Removal Expert Group, November 2025. Preparatory paper, not the draft act.
 11. Bellona Europa. [Feedback from the Carbon Removal Expert Group from the 10th of November 2026](https://eu.bellona.org/2026/12/10/feedback-from-the-carbon-removal-expert-group-from-the-10th-of-november-2026/). 10 December 2026. NGO commentary.
 12. EFTA. [EEA-Lex: 32024R3012](https://www.efta.int/eea-lex/32024r3012). EEA status record. Accessed 14 December 2026.
+13. NHO Byggenæringen. [Nå kommer nye klimaregler for byggenæringen](https://kommunikasjon.ntb.no/pressemelding/19169291/na-kommer-nye-klimaregler-for-byggenaeringen?publisherId=90278). Press release, 8 December 2026. Industry organisation.
