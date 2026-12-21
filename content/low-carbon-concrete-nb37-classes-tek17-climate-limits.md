@@ -4,8 +4,8 @@
  "seo_title": "Low-Carbon Concrete: NB37 Classes and TEK17 Limits",
  "description": "NB37:2025 names low-carbon concrete by its cut from an industry reference, and cement EPDs moved to net GWP. What that means for TEK17 climate limits.",
  "dek": "From January 2027, Norwegian buildings are measured against limit values for material emissions, and concrete is usually a large part of that number. The classes used to order low-carbon concrete were renamed in 2025, and the way cement emissions are reported changed the same year. A concrete order now needs more than a class name.",
- "date": "2026-12-24",
- "updated": "2026-12-24",
+ "date": "2026-12-21",
+ "updated": "2026-12-21",
  "minutes": 9,
  "tags": [
   "Low-carbon concrete",
